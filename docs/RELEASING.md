@@ -57,7 +57,8 @@
 
 ## 插件市场
 
-`logo.png` 已在仓库根目录，市场拿它当图标。市场不跟 GitHub Release 走，每个
+`logo.png` 已在仓库根目录并由 `logo/artwork/bilibili-atpy-logo-256.png` 生成，
+市场拿它当图标。高清定稿位于 `logo/artwork/`，不会进入 `git archive`。市场不跟 GitHub Release 走，每个
 版本都要去 <https://cloud.astrbot.app/publish> 填仓库地址提交一次；平台会自己
 抓 `main`、解析 `metadata.yaml`、打包并写索引。分类填 v4.30 的 ID，当前是
 `entertainment`。

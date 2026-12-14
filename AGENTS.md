@@ -12,6 +12,7 @@
 - 网络请求只用 `aiohttp`。
 - 数据落在 `data/plugin_data/astrbot_plugin_bilibili_atpy/`，不写插件目录。
 - 登录态（`SESSDATA` / `bili_jct`）不进日志、不进异常消息、不进提交。
+- 图标必须是根目录 `logo.png`。高清定稿保存在 `logo/artwork/`，根文件由 256px 版本生成；`.gitattributes` 将 `logo/` 排除出插件发布包。
 - **标识符一律英文**（函数、类、变量、参数、常量、测试用例名），注释、docstring、
   提示文案、指令名与磁盘上的 JSON 键保持中文。`content.get("记录", [])` 这类键是
   已落盘的数据，改动要迁移。

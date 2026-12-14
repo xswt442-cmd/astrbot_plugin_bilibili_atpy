@@ -32,3 +32,4 @@ uv.lock linguist-generated=true
 test/     export-ignore
 .github/  export-ignore
 uv.lock   export-ignore
+logo/**   export-ignore

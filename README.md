@@ -1,5 +1,7 @@
 # atpy
 
+<p><a href="https://github.com/xswt442-cmd/astrbot_plugin_bilibili_atpy/tree/main/logo/">Logo 定稿资源</a></p>
+
 用你自己的B站账号，每天挑一个视频，让模型写一句十字以内的锐评，@ 几个朋友发在评论区，再把结果同步到 QQ 群。
 
 ## 一轮做什么
