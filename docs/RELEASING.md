@@ -55,13 +55,15 @@
    三处版本号一致、`main` 的 CI 绿、标签未被占用、发布包里没有 `test/` 和
    `.github/` 且有 `main.py`。然后打标签（显式写 `main`）、建 Release。
 
-## 当前不上插件市场
+## 插件市场
 
-`logo.png` 没做，也不去 <https://cloud.astrbot.app/publish> 提交。要上市场时：
+`logo.png` 已在仓库根目录，市场拿它当图标。市场不跟 GitHub Release 走，每个
+版本都要去 <https://cloud.astrbot.app/publish> 填仓库地址提交一次；平台会自己
+抓 `main`、解析 `metadata.yaml`、打包并写索引。分类填 v4.30 的 ID，当前是
+`entertainment`。
 
-1. 补 `logo.png`（256×256、RGB 无 alpha，文件名是 AstrBot 硬编码的）
-2. 在 `release.yml` 的「确认发布包内容」里加回 logo 检查
-3. 每个版本都要去 publish 页面重新提交一次——市场不跟 GitHub Release 走
+发布包由 `git archive` 生成，`.gitattributes` 已排除 `test/`、`.github/` 和
+`uv.lock`，并保留 `main.py` 与 `logo.png`。
 
 ## 部署
 
